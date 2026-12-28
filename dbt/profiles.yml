@@ -1,0 +1,16 @@
+launch_tracker:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: ../launch.duckdb
+      threads: 2
+    # Not run yet: the same models are written to work on Snowflake.
+    snowflake:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', '') }}"
+      authenticator: externalbrowser
+      database: MARKETPLACE
+      warehouse: COMPUTE_WH
+      schema: GROWTH

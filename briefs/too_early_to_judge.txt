@@ -1,0 +1,5 @@
+{market} is in {months_open}. Season taken out, searches are {change_since_base}. That is {place_among_launches}. Verdict: {status}.
+
+At this age, launches that later did well and the market that was closed looked alike, so no target should change yet.
+
+To check: are new members coming back for another purchase, and do sellers list again after their first sale?

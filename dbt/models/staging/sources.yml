@@ -1,0 +1,5 @@
+version: 2
+sources:
+  - name: raw
+    description: Google Trends, searches for "vinted", downloaded on 28 December 2026
+    tables: [{name: country_months}, {name: us_weeks}, {name: us_rivals}]

@@ -1,0 +1,3 @@
+{market} is in {months_open}. Season taken out, searches are {change_since_base}. That is {place_among_launches}. Verdict: {status}.
+
+To check: which regions carry the change, and is supply keeping pace with buyers in each of them? The alert line stays at {alert_line}.

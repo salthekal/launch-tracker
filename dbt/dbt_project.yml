@@ -1,0 +1,16 @@
+name: launch_tracker
+version: "1.0"
+config-version: 2
+profile: launch_tracker
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+vars:
+  jump: 3          # a launch starts when searches reach 3 times their average of the 12 months before
+  min_level: 3     # and at least 3 points on the common scale (France = 100)
+  min_level_closed: 0.5  # Canada never became large, so it needs a lower floor
+models:
+  launch_tracker:
+    staging: {+materialized: view}
+    marts: {+materialized: table}

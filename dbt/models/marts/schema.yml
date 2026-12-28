@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: country_level
+    columns: [{name: level, tests: [not_null]}]
+  - name: season
+    columns: [{name: month_number, tests: [unique, not_null]}, {name: factor, tests: [not_null]}]
+  - name: launch_start
+    columns: [{name: geo, tests: [unique, not_null]}, {name: start_month, tests: [not_null]}]
+  - name: launch_quarters
+    columns: [{name: growth, tests: [not_null]}, {name: base_level, tests: [not_null]}]
+  - name: state_summary
+    columns:
+      - {name: state_code, tests: [unique, not_null]}
+      - {name: level_now, tests: [not_null]}
+      - {name: level_start, tests: [not_null]}

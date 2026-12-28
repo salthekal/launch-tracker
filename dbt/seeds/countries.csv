@@ -1,0 +1,29 @@
+geo,country,search_index,role
+FR,France,100,long open
+LT,Lithuania,98,long open
+PL,Poland,70,long open
+IT,Italy,66,new launch
+IE,Ireland,63,new launch
+BE,Belgium,61,second start
+PT,Portugal,59,new launch
+GB,United Kingdom,59,second start
+HU,Hungary,48,new launch
+NL,Netherlands,47,second start
+LV,Latvia,42,new launch
+SK,Slovakia,40,new launch
+HR,Croatia,40,new launch
+EE,Estonia,39,new launch
+RO,Romania,37,new launch
+ES,Spain,36,second start
+FI,Finland,36,new launch
+LU,Luxembourg,36,long open
+CZ,Czechia,35,long open
+SE,Sweden,33,new launch
+DK,Denmark,30,new launch
+DE,Germany,28,merged site
+GR,Greece,28,new launch
+SI,Slovenia,26,new launch
+AT,Austria,22,merged site
+AU,Australia,15,new launch
+US,United States,15,second start
+CA,Canada,2,closed

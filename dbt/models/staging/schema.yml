@@ -1,0 +1,6 @@
+version: 2
+models:
+  - name: stg_country_months
+    columns: [{name: geo, tests: [not_null, {relationships: {arguments: {to: ref('countries'), field: geo}}}]}, {name: value, tests: [not_null]}]
+  - name: stg_us_weeks
+    columns: [{name: area, tests: [not_null]}, {name: value, tests: [not_null]}]

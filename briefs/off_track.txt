@@ -1,0 +1,3 @@
+{market} is in {months_open}. Season taken out, searches are {change_since_base}. That is {place_among_launches}. Verdict: {status}. The alert line is {alert_line}.
+
+No market that stayed open has crossed this line at the same age. Before anyone changes the budget, please check: do active buyers and new listings in our own data show the same picture? Is it the same in every region? What do members who left say about shipping, price and choice?
