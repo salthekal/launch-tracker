@@ -4,6 +4,8 @@ Vinted's CEO said that next year's profit depends on whether the US test works. 
 
 **Live page:** https://salmanaboud.com/launch-tracker/
 
+The page is interactive: play the launch race, leave launches out and refit the forecast in the browser, move through the US map week by week, and test any 2027.
+
 ## What it found
 - **So far, yes.** At the same age, 9 of 14 earlier launches were smaller for their country.
 - **The bigger a launch starts, the less it grows in its second year** (correlation -0.89). Tested on launches it had not seen, this rule misses by 14% on average. Assuming no growth misses by 44%.
